@@ -1,0 +1,5 @@
+{
+  "name": "GooseTracks",
+  "description": "The ultimate course, schedule, and grade manager for Waterloo students. Keeps your academic life in check with a Honk.",
+  "requestFramePermissions": []
+}
