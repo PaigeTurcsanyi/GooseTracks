@@ -101,7 +101,7 @@ export const Events: React.FC<EventsProps> = ({ data, onAddEvent, onUpdateEvent,
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
          {extraEvents.length > 0 ? extraEvents.map(event => (
              <div key={event.id} className="bg-[#1E1E1E] rounded-xl border border-gray-800 overflow-hidden group hover:border-yellow-500/50 transition-all relative">
-                <div className="absolute top-2 right-2 flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity z-30">
+                <div className="absolute top-2 right-2 flex gap-1 transition-opacity z-30 bg-black/20 p-1 rounded">
                     <button 
                         type="button"
                         onClick={(e) => handleEditClick(e, event)} 
@@ -112,7 +112,10 @@ export const Events: React.FC<EventsProps> = ({ data, onAddEvent, onUpdateEvent,
                     </button>
                     <button 
                         type="button"
-                        onClick={(e) => handleDelete(e, event.id)} 
+                        onClick={(e) => {
+                            console.log("DELETE BUTTON CLICKED!");
+                            handleDelete(e, event.id);
+                        }} 
                         className="p-2 bg-black/60 text-red-400 rounded hover:bg-red-500 hover:text-white transition cursor-pointer pointer-events-auto"
                         title="Delete Event"
                     >
